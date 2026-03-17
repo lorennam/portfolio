@@ -1,8 +1,34 @@
-.main {
-  background-color: blueviolet;
+.texto h1 {
+  color: black;
+  font-family: "Courier New", Courier, monospace;
+  margin-top: 25px;
+  text-align: center;
 }
 
-.textos {
-  color: beige;
-  text-decoration: overline;
+.texto p {
+  text-align: center;
+  margin: 10px 0 0 0;
+  width: 50%;
+}
+
+.quadrado {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin: 50px auto;
+}
+
+.quadrado img {
+  width: 250px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 10px;
+  position: fixed;
+  top: 80px;
+  left: 80px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
 }
